@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Krish Techmart — POS Sales & Service</title>
+  <meta name="description" content="Krish Techmart — Modern POS solutions, accessories & service center" />
+  <style>
+    /* Simple modern CSS — replace colors to match your brand */
+    :root{
+      --royal:#0b61d8;
+      --silver:#c7ced6;
+      --bg:#0f1724;
+      --card:#0b1220;
+      --glass: rgba(255,255,255,0.04);
+      --accent:#7dd3fc;
+      --max-width:1200px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg) 0%, #071022 100%);color:#e6eef8;}
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;gap:18px;padding:12px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo-mark{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--royal),#3b82f6);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(11,97,216,0.2);font-weight:700;font-size:20px}
+    nav{margin-left:auto;display:flex;gap:16px;align-items:center}
+    a.navlink{color:var(--silver);text-decoration:none;padding:8px 12px;border-radius:8px}
+    a.cta{background:linear-gradient(90deg,var(--royal),#2dd4bf);color:#04202b;padding:10px 14px;border-radius:10px;font-weight:600;text-decoration:none}
+
+    .hero{display:grid;grid-template-columns:1fr 540px;gap:32px;align-items:center;padding:48px 0}
+    .eyebrow{display:inline-block;background:var(--glass);color:var(--silver);padding:6px 10px;border-radius:999px;font-size:13px}
+    h1{font-size:42px;margin:12px 0 8px;line-height:1.05}
+    p.lead{color:#a7b6c9;font-size:16px;max-width:620px}
+    .buttons{display:flex;gap:12px;margin-top:18px}
+
+    /* POS mockup */
+    .mockup{background:linear-gradient(180deg,#051428 0%, #082034 100%);border-radius:14px;padding:18px;box-shadow:0 10px 40px rgba(2,6,23,0.6)}
+    .mockup img{width:100%;border-radius:10px;display:block}
+
+    /* Features */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .feature-title{font-weight:700;margin-top:8px}
+    .grid-products{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+
+    /* Footer */
+    footer{border-top:1px solid rgba(255,255,255,0.04);margin-top:48px;padding-top:24px;color:var(--silver);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .mockup{order:-1}
+      .features{grid-template-columns:repeat(2,1fr)}
+      .grid-products{grid-template-columns:repeat(2,1fr)}
+      header{padding-bottom:8px}
+    }
+    @media (max-width:540px){
+      .features{grid-template-columns:1fr}
+      .grid-products{grid-template-columns:1fr}
+      h1{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-mark">K</div>
+        <div>
+          <div style="font-weight:700">Krish Techmart</div>
+          <div style="font-size:12px;color:var(--silver)">POS Sales • Accessories • Service</div>
+        </div>
+      </div>
+      <nav>
+        <a class="navlink" href="#features">Features</a>
+        <a class="navlink" href="#products">Products</a>
+        <a class="navlink" href="#service">Service</a>
+        <a class="cta" href="#contact">Request Quote</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="eyebrow">Trusted POS solutions — Since 2010</span>
+          <h1>Modern POS systems for stores, restaurants & service centers</h1>
+          <p class="lead">Krish Techmart builds and services fast, reliable Point of Sale systems and supplies accessories — card readers, receipt printers, barcode scanners and spare parts. Easy setup, local support, and training included.</p>
+
+          <div class="buttons">
+            <a class="cta" href="#products">Explore POS Systems</a>
+            <a class="navlink" href="#service">Book a Service</a>
+          </div>
+
+          <div class="features" style="margin-top:28px">
+            <div class="card">
+              <div style="font-size:12px;color:var(--silver)">Fast Checkout</div>
+              <div class="feature-title">Lightning-fast billing</div>
+              <div style="margin-top:8px;color:#9fb0c7;font-size:13px">Optimized UI for quick orders and minimal training time.</div>
+            </div>
+            <div class="card">
+              <div style="font-size:12px;color:var(--silver)">Local Support</div>
+              <div class="feature-title">On-site & remote service</div>
+              <div style="margin-top:8px;color:#9fb0c7;font-size:13px">Spare parts and repairs from our certified technicians.</div>
+            </div>
+            <div class="card">
+              <div style="font-size:12px;color:var(--silver)">Secure</div>
+              <div class="feature-title">Safe payments & backups</div>
+              <div style="margin-top:8px;color:#9fb0c7;font-size:13px">Encrypted payment flows and daily backups of sales data.</div>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="mockup">
+          <!-- Replace the image URL below with your product/hero image -->
+          <img src="https://images.unsplash.com/photo-1587825140708-4a5f8a8a2b88?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="POS terminal on counter with receipts and accessories" />
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <div style="flex:1;background:rgba(255,255,255,0.02);padding:10px;border-radius:8px">Model: KT-POS 400</div>
+            <div style="flex:1;background:rgba(255,255,255,0.02);padding:10px;border-radius:8px">Price: ₹14,999</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="products">
+        <h2 style="margin-top:8px">Featured Products</h2>
+        <div class="grid-products">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1519337265831-281ec6cc8514?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="POS terminal" style="width:100%;height:140px;object-fit:cover;border-radius:8px"/>
+            <div style="margin-top:10px;font-weight:700">All-in-one POS Terminal</div>
+            <div style="color:var(--silver);font-size:13px;margin-top:6px">Compact terminal with touchscreen, printer, and integrated card reader.</div>
+            <div style="margin-top:10px;font-weight:700">₹14,999 <span style="font-size:13px;color:#9fb0c7;font-weight:500">(Incl. setup)</span></div>
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1585386959984-a4155227c0a9?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="barcode scanner" style="width:100%;height:140px;object-fit:cover;border-radius:8px"/>
+            <div style="margin-top:10px;font-weight:700">Barcode Scanner</div>
+            <div style="color:var(--silver);font-size:13px;margin-top:6px">Fast, accurate scans for retail and inventory.</div>
+            <div style="margin-top:10px;font-weight:700">₹2,499</div>
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1590487980493-2e2d2e5b9f6d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="receipt printer" style="width:100%;height:140px;object-fit:cover;border-radius:8px"/>
+            <div style="margin-top:10px;font-weight:700">Thermal Receipt Printer</div>
+            <div style="color:var(--silver);font-size:13px;margin-top:6px">Durable, fast printing for all counters.</div>
+            <div style="margin-top:10px;font-weight:700">₹3,199</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="service" style="margin-top:40px">
+        <h2>Service & Repairs</h2>
+        <div style="display:flex;gap:18px;margin-top:12px;align-items:center">
+          <div style="flex:1" class="card">
+            <div style="font-weight:700">On-site repair</div>
+            <div style="color:var(--silver);margin-top:8px">Certified technicians, spare parts in stock, and post-repair testing.</div>
+            <ul style="margin-top:10px;color:#9fb0c7">
+              <li>Express service (24–48 hrs)</li>
+              <li>Warranty repairs</li>
+              <li>Preventive maintenance</li>
+            </ul>
+          </div>
+          <div style="width:320px" class="card">
+            <div style="font-weight:700">Service Request</div>
+            <form style="margin-top:10px;display:flex;flex-direction:column;gap:8px">
+              <input placeholder="Name" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"/>
+              <input placeholder="Phone or Email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"/>
+              <select style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+                <option>Choose service</option>
+                <option>On-site repair</option>
+                <option>Spare part replacement</option>
+                <option>Software update</option>
+              </select>
+              <button style="padding:10px;border-radius:8px;border:none;background:linear-gradient(90deg,var(--royal),#06b6d4);color:#02111a;font-weight:700">Submit Request</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer id="contact">
+      <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+        <div style="flex:1;min-width:260px">
+          <div style="font-weight:700">Krish Techmart</div>
+          <div style="margin-top:8px">1/147 North Muslim Street, Kurumbar - 628207</div>
+          <div style="margin-top:6px">Phone: +91 98765 43210</div>
+          <div style="margin-top:6px">Email: contact@krishtechmart.example</div>
+        </div>
+        <div style="min-width:220px">
+          <div style="font-weight:700">Opening hours</div>
+          <div style="margin-top:8px;color:var(--silver)">Mon–Sat: 9:30 AM — 7:30 PM</div>
+          <div style="margin-top:6px;color:var(--silver)">Sun: Closed</div>
+        </div>
+        <div style="margin-left:auto;align-self:center">
+          <div style="font-size:13px;color:var(--silver)">© Krish Techmart — All rights reserved</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
